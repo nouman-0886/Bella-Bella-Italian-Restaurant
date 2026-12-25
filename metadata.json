@@ -1,0 +1,6 @@
+{
+  "name": "Bella Bella Italian Restaurant",
+  "description": "Modern redesigned prototype for Bella Bella Italian Restaurant in Midtown Tallahassee, featuring interactive dinner and beverage menus, catering quote builder, marinara shop, table reservations, and mobile-first ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
